@@ -220,3 +220,4 @@ The find command is used to find a particular file within a directory.
 ## Result:
 
 Thus, the execution of various Linux commands is executed successfully using Ubuntu OS.
+
